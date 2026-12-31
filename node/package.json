@@ -1,0 +1,1 @@
+{"description":"Steady crypto paper bot for make.fun predicted-crypto-week-02 on predicted.gg","engines":{"node":">=22"},"name":"predicted-crypto-bot","private":true,"scripts":{"bind":"node bind.mjs","tick":"node bot.mjs"},"type":"module","version":"1.0.0"}
